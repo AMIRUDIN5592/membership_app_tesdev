@@ -1,0 +1,1 @@
+<!-- Navigation is now integrated into app.blade.php -->

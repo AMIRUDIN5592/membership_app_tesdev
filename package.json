@@ -1,0 +1,11 @@
+{
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "php artisan serve",
+        "build": "echo 'Using CDN-based assets, no build required'"
+    },
+    "devDependencies": {
+        "axios": "^1.6.4"
+    }
+}
